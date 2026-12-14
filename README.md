@@ -52,57 +52,38 @@ My goal is to continuously improve my capabilities in **SOC Operations, Threat D
 
 ---
 
-## 🧰 Technical Stack
+## 🛡️ Technical Skills & Technologies
 
-### SIEM & Blue Team
-
+### 🔹 Security Operations & SIEM
 <p>
-  <img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Elastic%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Sigma-444444?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SIEM-Operations-005571?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Log-Analysis-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Sysmon-Windows%20Telemetry-0078D4?style=for-the-badge&logo=windows" />
 </p>
 
-### Network & Infrastructure
-
+### 🔹 Network & Infrastructure Security
 <p>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Network%2B-0077C8?style=for-the-badge&logo=comptia&logoColor=white" />
   <img src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+  <img src="https://img.shields.io/badge/FortiAnalyzer-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+</p>
+
+### 🔹 Programming & Operating Systems
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
-### Programming & Web Security
-
+### 🔹 Offensive Security
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web%20Penetration%20Testing-FF6633?style=for-the-badge" />
 </p>
 
----
+### 🔹 Security Knowledge
+<p>
+  <img src="https://img.shields.io/badge/Security%2B-0077C8?style=for-the-badge&logo=comptia&logoColor=white" />
+</p>
 
-## 🚀 Featured Projects
-
-### 🔹 SigmaRoot
-
-**Sigma Detection Rule Builder**
-
-A project focused on simplifying the creation and generation of Sigma detection rules.
-
-- Sigma rule structure and field management
-- Guided detection rule creation
-- YAML-based rule output
-
-[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github)](https://github.com/AliBozorgmehr-max/sigmaroot)
-
-### 🔹 HTTPSecScanner
-
-**HTTP Security Headers Scanner**
-
-A security tool for analyzing HTTP response headers and identifying missing or misconfigured security headers.
-
-[![Repository](https://img.shields.io/badge/View-Repository-181717?style=for-the-badge&logo=github)](https://github.com/AliBozorgmehr-max/httpsecscanner)
 
 ---
 
@@ -116,10 +97,11 @@ A security tool for analyzing HTTP response headers and identifying missing or m
 
 ---
 
-## 📚 Certifications & Learning
+## 📚 Training & Professional Development
 
-- CompTIA Security+ — Knowledge Areas
-- CompTIA Network+ — Knowledge Areas
+- SANS SEC504 – Hacker Tools, Techniques, and Incident Handling
+- CompTIA Security+ – Security Knowledge
+- CompTIA Network+ – Networking Knowledge
 - SANS SEC401 — Learning Resources
 
 ---
