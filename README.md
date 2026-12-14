@@ -1,63 +1,148 @@
+# 👋 Hi, I'm Ali Bozorgmehr
 
-<h1 align="center">Hi 👋, I'm Ali Bozorgmehr</h1>
-<h3 align="center">Junior SOC Analyst | Web Pentester | Cybersecurity Enthusiast</h3>
+\<h3 align="center">SOC Analyst Tier 1 | Blue Team | Security Operations\</h3>
 
-<p align="center">
-Focused on Security Monitoring, Log Analysis, Incident Response and Web Application Security.
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Security+Monitoring+%7C+Log+Analysis;SIEM+Operations+%7C+Alert+Triage;Threat+Detection+%7C+Incident+Investigation;Building+Practical+Cybersecurity+Tools](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=750\&lines=Security+Monitoring+%7C+Log+Analysis;SIEM+Operations+%7C+Alert+Triage;Threat+Detection+%7C+Incident+Investigation;Building+Practical+Cybersecurity+Tools)" alt="Typing SVG" />
+\</p>
 
----
-
-## 👨‍💻 About Me
-
-- 🔭 Currently working on **Security Monitoring, Web Pentesting & SOC**
-- 🌱 Currently learning **Artificial Intelligence in Cybersecurity**
-- 🛡 Interested in **Detection Engineering, Incident Response, and Bug Bounty**
-- 💬 Ask me about **Security, Linux, Pentesting, Bug Bounty**
-- 📫 Reach me at: **bozorgmehrali516@gmail.com**
-
----
-
-## 🧠 Professional Summary
-
-I am a **Junior SOC Analyst** with hands‑on experience in **log analysis, security monitoring, and basic incident investigation**.  
-I work with tools such as **Splunk, Sysmon, and FortiGate** to analyze security events and detect suspicious activities.
-
-Alongside defensive security, I actively practice **web application penetration testing and bug bounty**, focusing on vulnerabilities from the **OWASP Top 10**.
-
-My goal is to grow into a highly skilled **Security Engineer capable of both offensive and defensive security operations**.
+\<p align="center">
+&#x20; \<a href="[https://github.com/AliBozorgmehr-max](https://github.com/AliBozorgmehr-max)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-AliBozorgmehr--max-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-AliBozorgmehr--max-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:bozorgmehrali516\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://t.me/Socroot](https://t.me/Socroot)">
+&#x20;   \<img src="[https://img.shields.io/badge/Telegram-Soc%20Root-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-Soc%20Root-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## 🛡 Security Skills & Technologies
+## 🛡️ About Me
 
-![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)
-![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-black?style=flat-square&logo=burpsuite)
-![Wireshark](https://img.shields.io/badge/-Wireshark-black?style=flat-square&logo=wireshark)
-![Nmap](https://img.shields.io/badge/-Nmap-black?style=flat-square&logo=nmap)
-![SQLmap](https://img.shields.io/badge/-SQLmap-black?style=flat-square)
-![OWASP Top 10](https://img.shields.io/badge/-OWASP%20Top%2010-black?style=flat-square)
-![Splunk](https://img.shields.io/badge/-Splunk-black?style=flat-square&logo=splunk)
-![Sysmon](https://img.shields.io/badge/-Sysmon-black?style=flat-square&logo=windows)
-![FortiGate](https://img.shields.io/badge/-FortiGate-black?style=flat-square&logo=fortinet)
-![Log Analysis](https://img.shields.io/badge/-Log%20Analysis-black?style=flat-square&logo=datadog)
-![Network+](https://img.shields.io/badge/-Network%2B-black?style=flat-square&logo=comptia)
-![Security+](https://img.shields.io/badge/-Security%2B-black?style=flat-square&logo=comptia)
-![SANS SEC401](https://img.shields.io/badge/-SANS%20SEC401-black?style=flat-square&logo=googleclassroom)
+I'm a **SOC Analyst Tier 1** focused on defensive security operations, security monitoring, and threat detection.
 
----
+I enjoy investigating suspicious activities, analyzing security events, correlating logs, and understanding attacker behavior from a defensive perspective.
 
+My work and technical interests revolve around:
 
+- 🔍 **Security Monitoring:** Monitoring endpoint, network, and security events.
+- 🚨 **Alert Triage:** Reviewing alerts, validating suspicious activities, and prioritizing security events.
+- 📊 **SIEM Operations:** Working with Splunk and Elastic Stack for log analysis and security monitoring.
+- 🖥️ **Endpoint Security:** Analyzing Windows events and Sysmon telemetry.
+- 🧩 **Detection Engineering:** Exploring Sigma rules and detection logic.
+- 🌐 **Web Security:** Practical knowledge of web application vulnerabilities and OWASP Top 10.
 
-## 📊 GitHub Statistics
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AliBozorgmehr-max&show_icons=true&theme=github_dark"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AliBozorgmehr-max&theme=dark"/>
-</p>
+My goal is to develop strong technical capabilities in **SOC Operations, Threat Detection, Incident Response, and Security Engineering**.
 
 ---
 
+## ⚔️ Core Competencies
 
-⭐ Always learning, building, and improving in **Cybersecurity**
+| Domain                | Focus Areas                                            |
+| --------------------- | ------------------------------------------------------ |
+| SOC Operations        | Security Monitoring, Alert Triage, Event Investigation |
+| SIEM                  | Splunk, Elastic Stack, Log Analysis                    |
+| Endpoint Security     | Windows Event Logs, Sysmon                             |
+| Network Security      | Network Traffic Analysis, Wireshark                    |
+| Detection Engineering | Sigma Rules, Detection Logic                           |
+| Incident Response     | Initial Investigation, Evidence Analysis               |
+| Web Security          | OWASP Top 10, Burp Suite                               |
+
+---
+
+## 🧰 Technical Stack
+
+### SIEM & Blue Team
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-000000?style=for-the-badge\&logo=splunk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Elastic%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white](https://img.shields.io/badge/Elastic%20Stack-005571?style=for-the-badge\&logo=elastic\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge\&logo=windows\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Sigma-444444?style=for-the-badge](https://img.shields.io/badge/Sigma-444444?style=for-the-badge)" />
+\</p>
+
+### Network & Infrastructure
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white](https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge\&logo=fortinet\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)" />
+\</p>
+
+### Programming & Web Security
+
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/OWASP-000000?style=for-the-badge\&logo=owasp\&logoColor=white)" /> \</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🔹 SigmaRoot
+
+**Sigma Detection Rule Builder**
+
+A project focused on simplifying the creation and generation of Sigma detection rules.
+
+- Sigma rule structure and field management
+- Detection rule creation workflow
+- YAML-based rule output
+
+🔗 [View Repository](https://github.com/AliBozorgmehr-max/sigmaroot)
+
+### 🔹 HTTPSecScanner
+
+**HTTP Security Headers Scanner**
+
+A security tool focused on analyzing HTTP response headers and identifying missing or misconfigured security headers.
+
+🔗 [View Repository](https://github.com/AliBozorgmehr-max/httpsecscanner)
+
+---
+
+## 🎯 Current Focus
+
+- Improving SIEM investigation and alert triage skills.
+- Developing Windows endpoint log analysis capabilities.
+- Writing and understanding Sigma detection rules.
+- Practicing threat detection and incident investigation.
+- Building practical open-source cybersecurity tools.
+
+---
+
+## 📚 Certifications & Learning
+
+- CompTIA Security+ — Knowledge Areas
+- CompTIA Network+ — Knowledge Areas
+- SANS SEC401 — Security Essentials (Learning)
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AliBozorgmehr-max&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=AliBozorgmehr-max\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AliBozorgmehr-max&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AliBozorgmehr-max\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=AliBozorgmehr-max&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=AliBozorgmehr-max\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="mailto\:bozorgmehrali516\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://t.me/Socroot](https://t.me/Socroot)">
+&#x20;   \<img src="[https://img.shields.io/badge/Telegram-Soc%20Root-blue?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-Soc%20Root-blue?style=for-the-badge\&logo=telegram\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/AliBozorgmehr-max](https://github.com/AliBozorgmehr-max)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>"Analyze the evidence. Understand the behavior. Detect the threat."\</i>
+\</p>
